@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Auto-Translate Selection — Options</title>
+  <style>
+    body { font: 14px/1.45 system-ui, -apple-system, Segoe UI, Roboto, Arial; padding: 24px; max-width: 720px; }
+    label { display: block; margin: 10px 0 6px; font-weight: 600; }
+    input, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 8px; }
+    small { color: #666; }
+    button { margin-top: 14px; padding: 8px 14px; border-radius: 8px; cursor: pointer; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Auto-Translate Selection — Options</h1>
+
+  <label>Translation Endpoint</label>
+  <input id="endpoint" placeholder="https://libretranslate.com/translate" />
+
+  <label>API Key (optional)</label>
+  <input id="apiKey" placeholder="your-api-key (if required)" />
+
+  <div class="row">
+    <div>
+      <label>Default Source</label>
+      <input id="source" value="auto" />
+      <small>Use <code>auto</code> to auto-detect language.</small>
+    </div>
+    <div>
+      <label>Target Languages (comma separated)</label>
+      <input id="targets" placeholder="en,it,es,de,fr" />
+    </div>
+  </div>
+
+  <button id="save">Save</button>
+
+  <script src="opt

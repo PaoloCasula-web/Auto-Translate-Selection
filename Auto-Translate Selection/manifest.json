@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Auto-Translate Selection",
+  "version": "1.0.0",
+  "description": "Highlight any text → inline translation popup with quick language switching.",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Auto-Translate Selection (Options in extension details)"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://libretranslate.com/*",
+    "https://translate.argosopentech.com/*"
+  ],
+  "options_page": "options.html"
+}
